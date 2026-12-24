@@ -4,7 +4,7 @@
 
 ## Included sources
 
-Android release sources: 3comp, Peanuts Native, PokeDaisy, PULSE, Mimir, Pokebonk, PKForge, fulldex, Brave, NeoStation, Argosy Launcher, DroidDeck, Moonlight Android, and Artemis (the Apollo/Moonlight Noir Android client).
+Android release sources: 3comp, Peanuts Native, PokeDaisy, PULSE, Mimir, Pokebonk, PKForge, fulldex, Brave, NeoStation, Argosy Launcher, DroidDeck, Moonlight Android, Artemis (the Apollo/Moonlight Noir Android client), and [Recompa](https://recompa.app/) (its Android launcher APK).
 
 ## Not importable as Android APK sources
 
